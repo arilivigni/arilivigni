@@ -15,7 +15,7 @@ He also have previous experience designing and implementing cloud and DevOps sol
 
 ### ⚡ Fun facts and Away from the Keyboard
 
-- Away from the Keyboard Away from the keyboard
+- Away from the keyboard
   - Ari enjoys playing Ultimate Frisbee, cycling, hiking, working out, coaching lacrosse, flying drones, and 3D printing.
 - I have and like body :art: aka tattoos
   - [Horseshoes and Hand Grenades Tattoo](https://hshgtattoo.com/) is where I get my work done.
